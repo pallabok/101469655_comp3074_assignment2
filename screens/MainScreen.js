@@ -65,7 +65,7 @@ export default function MainScreen() {
   }
 
   return (
-    <ScrollView style={styles.screen} contentContainerStyle={styles.container}>
+      <ScrollView style={styles.screen} contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
       {/* title with 2 colours */}
       <Text style={styles.title}>
         Pay <Text style={styles.titlePink}>Calculator</Text>
